@@ -1,0 +1,887 @@
+Last login: Sat Nov 15 02:07:13 on ttys001
+admin@MacBook-Pro-RushB ОПИ % mkdir lab_svn
+admin@MacBook-Pro-RushB ОПИ % mkdir lab_git
+admin@MacBook-Pro-RushB ОПИ % cp ~/Downloads/commit9/* lab_svn/  
+admin@MacBook-Pro-RushB ОПИ % cp ~/Downloads/commit9/* lab_git/
+admin@MacBook-Pro-RushB ОПИ % svnadmin create svnrepo  
+zsh: command not found: svnadmin
+admin@MacBook-Pro-RushB ОПИ % brew install svnadmin
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Auto-updated Homebrew!
+Updated 5 taps (gromgit/fuse, caarlos0/tap, supabase/tap, homebrew/core and homebrew/cask).
+==> New Formulae
+aklomp-base64: Fast Base64 stream encoder/decoder in C99, with SIMD acceleration
+asm-lsp: Language server for NASM/GAS/GO Assembly
+bulletty: Pretty feed reader (ATOM/RSS) that stores articles in Markdown files
+claude-code-router: Tool to route Claude Code requests to different models and customize any request
+claude-code-templates: CLI tool for configuring and monitoring Claude Code
+container: Create and run Linux containers using lightweight virtual machines
+container-canary: Test and validate container requirements against versioned manifests
+corepack: Package acting as bridge between Node projects and their package managers
+cpptrace: Simple, portable, and self-contained stacktrace library for C++11 and newer
+docmd: Minimal Markdown documentation generator
+doh: Stand-alone DNS-over-HTTPS resolver using libcurl
+eigen@3: C++ template library for linear algebra
+fake-gcs-server: Emulator for Google Cloud Storage API
+filebrowser: Web File Browser
+forgejo-cli: CLI tool for interacting with Forgejo
+framework-tool-tui: TUI for controlling and monitoring Framework Computers hardware
+gcl: GNU Common Lisp
+getparty: Multi-part HTTP download manager
+gitlab-ci-linter: Command-line tool to lint GitLab CI YAML files
+gocheat: TUI Cheatsheet for keybindings, hotkeys and more
+goclone: Website Cloner
+hack-browser-data: Command-line tool for decrypting and exporting browser data
+haraka: Fast, highly extensible, and event driven SMTP server
+harbor-cli: CLI for Harbor container registry
+helm@3: Kubernetes package manager
+hexhog: Hex viewer/editor
+icu4c@78: C/C++ and Java libraries for Unicode and globalization
+intelli-shell: Like IntelliSense, but for shells
+kibi: Text editor in ≤1024 lines of code, written in Rust
+ktea: Kafka TUI client
+magika: Fast and accurate AI powered file content types detection
+mark: Sync your markdown files with Confluence pages
+mcat: Terminal image, video, directory, and Markdown viewer
+mysql-to-sqlite3: Transfer data from MySQL to SQLite
+node@24: Open-source, cross-platform JavaScript runtime environment
+openlist: New AList fork addressing anti-trust issues
+openssl@1.1: Cryptography and SSL/TLS Toolkit
+permify: Open-source authorization service & policy engine based on Google Zanzibar
+postgres-language-server: Language Server for Postgres
+qcoro6: C++ Coroutines for Qt
+quint: Core tool for the Quint specification language
+rails-mcp-server: MCP server for Rails applications
+reddix: Reddit, refined for the terminal
+rumdl: Markdown Linter and Formatter written in Rust
+sqlite3-to-mysql: Transfer data from SQLite to MySQL
+taskline: Tasks, boards & notes for the command-line habitat
+teamtype: Peer-to-peer, editor-agnostic collaborative editing of local text files
+ts_query_ls: LSP implementation for Tree-sitter's query files
+tscriptify: Golang struct to TypeScript class/interface converter
+tuios: Terminal UI OS (Terminal Multiplexer)
+==> New Casks
+affinity: Image editing and design software
+ape: Software for DNA sequence analysis and annotation
+archi: Open-source ArchiMate modelling toolkit
+astro-editor: Markdown editor for Astro content collections
+svu
+chitubox: 3D printing slicer software
+digicheck-ng: Audio analysis software
+disk-jockey: Disk image creator and analyser for retro computers or emulators
+djstudio@next: DAW for DJs
+dotnet-sdk@9: Developer platform
+exelearning: Authoring tool to create educational resources
+font-urw-core35
+freepdf: Reader that supports translating PDF documents
+freetex: Free intelligent formula recognition software
+laserpecker-design-space: Laser engraving and cutting software
+mcloud: China Mobile Cloud Drive
+nkoda: Digital sheet music app
+okta-verify: Identity verification provider
+openlist-app: Desktop application for OpenList
+pot: Software for text translation and recognition
+qidistudio: Slicer software for QIDI 3D printers
+shell360: Cross-platform SSH & SFTP client
+simplysign: Emulates a physical crypto card/reader for proCertum SmartSign
+whodb: Database management tool with AI-powered features
+wootility: Configuration software for Wooting keyboards
+
+You have 75 outdated formulae and 2 outdated casks installed.
+
+Warning: No available formula with the name "svnadmin".
+==> Searching for similarly named formulae and casks...
+Error: No formulae or casks found for svnadmin.
+admin@MacBook-Pro-RushB ОПИ %         brew install subversion
+==> Fetching downloads for: subversion
+✔︎ Bottle Manifest subversion (1.14.5_2)            [Downloaded   25.0KB/ 25.0KB]
+✔︎ Bottle Manifest apr (1.7.6)                      [Downloaded   11.9KB/ 11.9KB]
+✔︎ Bottle Manifest ca-certificates (2025-11-04)     [Downloaded    2.0KB/  2.0KB]
+✔︎ Bottle Manifest openssl@3 (3.6.0)                [Downloaded   11.8KB/ 11.8KB]
+✔︎ Bottle Manifest apr-util (1.6.3_1)               [Downloaded   18.7KB/ 18.7KB]
+✔︎ Bottle Manifest utf8proc (2.11.1)                [Downloaded    7.4KB/  7.4KB]
+✔︎ Bottle ca-certificates (2025-11-04)              [Downloaded  134.7KB/134.7KB]
+✔︎ Bottle apr-util (1.6.3_1)                        [Downloaded  250.7KB/250.7KB]
+✔︎ Bottle apr (1.7.6)                               [Downloaded  405.6KB/405.6KB]
+✔︎ Bottle utf8proc (2.11.1)                         [Downloaded  187.7KB/187.7KB]
+✔︎ Bottle openssl@3 (3.6.0)                         [Downloaded   10.9MB/ 10.9MB]
+✔︎ Bottle subversion (1.14.5_2)                     [Downloaded    8.2MB/  8.2MB]
+==> Installing dependencies for subversion: apr, ca-certificates, openssl@3, apr-util and utf8proc
+==> Installing subversion dependency: apr
+==> Pouring apr--1.7.6.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/apr/1.7.6: 58 files, 1.5MB
+==> Installing subversion dependency: ca-certificates
+==> Pouring ca-certificates--2025-11-04.all.bottle.1.tar.gz
+==> Regenerating CA certificate bundle from keychain, this may take a while...
+🍺  /opt/homebrew/Cellar/ca-certificates/2025-11-04: 4 files, 241.5KB
+==> Installing subversion dependency: openssl@3
+==> Pouring openssl@3--3.6.0.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@3/3.6.0: 7,609 files, 37.7MB
+==> Installing subversion dependency: apr-util
+==> Pouring apr-util--1.6.3_1.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/apr-util/1.6.3_1: 55 files, 937.3KB
+==> Installing subversion dependency: utf8proc
+==> Pouring utf8proc--2.11.1.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/utf8proc/2.11.1: 11 files, 815.3KB
+==> Installing subversion
+==> Pouring subversion--1.14.5_2.arm64_sequoia.bottle.1.tar.gz
+==> Caveats
+svntools have been installed to:
+  /opt/homebrew/opt/subversion/libexec
+
+The perl bindings are located in various subdirectories of:
+  /opt/homebrew/opt/subversion/lib/perl5
+==> Summary
+🍺  /opt/homebrew/Cellar/subversion/1.14.5_2: 230 files, 32.5MB
+==> Running `brew cleanup subversion`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Caveats
+==> subversion
+svntools have been installed to:
+  /opt/homebrew/opt/subversion/libexec
+
+The perl bindings are located in various subdirectories of:
+  /opt/homebrew/opt/subversion/lib/perl5
+admin@MacBook-Pro-RushB ОПИ % svnadmin create ~/svnrepo
+
+admin@MacBook-Pro-RushB ОПИ % svn checkout file://$HOME/svnrepo svn_u1
+svn checkout file://$HOME/svnrepo svn_u2
+svn checkout file://$HOME/svnrepo svn_u3
+Checked out revision 0.
+Checked out revision 0.
+Checked out revision 0.
+admin@MacBook-Pro-RushB ОПИ % cd 2lab
+admin@MacBook-Pro-RushB 2lab % svnadmin create ~/svnrepo               
+
+svnadmin: E165002: '/Users/admin/svnrepo' is an existing repository
+admin@MacBook-Pro-RushB 2lab % svn checkout file://$HOME/svnrepo svn_u1
+svn checkout file://$HOME/svnrepo svn_u2
+svn checkout file://$HOME/svnrepo svn_u3
+Checked out revision 0.
+Checked out revision 0.
+Checked out revision 0.
+admin@MacBook-Pro-RushB 2lab % cd svn_u1
+admin@MacBook-Pro-RushB svn_u1 % cp ~/Downloads/commit9/* .
+admin@MacBook-Pro-RushB svn_u1 % svn add *
+A         *
+A         B.java
+A         F.java
+A         H.java
+A         J.java
+admin@MacBook-Pro-RushB svn_u1 % svn commit -m "r0: initial import"
+Adding         *
+Adding         B.java
+Adding         F.java
+Adding         H.java
+Adding         J.java
+Transmitting file data .....done
+Committing transaction...
+Committed revision 1.
+admin@MacBook-Pro-RushB svn_u1 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u3"
+admin@MacBook-Pro-RushB svn_u3 % svn update
+Updating '.':
+A    *
+A    B.java
+A    F.java
+A    H.java
+A    J.java
+Updated to revision 1.
+admin@MacBook-Pro-RushB svn_u3 % echo "// r1 from user3" >> B.java
+admin@MacBook-Pro-RushB svn_u3 % svn commit -m "r1 user3"
+Sending        B.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 2.
+admin@MacBook-Pro-RushB svn_u3 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u1"
+svn update
+echo "// r2 from user1" >> F.java
+svn commit -m "r2 user1"
+Updating '.':
+U    B.java
+Updated to revision 2.
+Sending        F.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 3.
+admin@MacBook-Pro-RushB svn_u1 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u2"
+svn update
+echo "// r3 from user2" >> H.java
+svn commit -m "r3 user2"
+
+Updating '.':
+A    *
+A    B.java
+A    F.java
+A    H.java
+A    J.java
+Updated to revision 3.
+Sending        H.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 4.
+admin@MacBook-Pro-RushB svn_u2 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u1"
+svn update
+echo "// r4 from user1" >> J.java
+svn commit -m "r4 user1"
+
+Updating '.':
+U    H.java
+Updated to revision 4.
+Sending        J.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 5.
+admin@MacBook-Pro-RushB svn_u1 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u3"
+svn update
+echo "// r5 from user3" >> B.java
+svn commit -m "r5 user3"
+
+Updating '.':
+U    F.java
+U    H.java
+U    J.java
+Updated to revision 5.
+Sending        B.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 6.
+admin@MacBook-Pro-RushB svn_u3 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u2"
+svn update
+echo "// r6 from user2" >> F.java
+svn commit -m "r6 user2"
+
+Updating '.':
+U    B.java
+U    J.java
+Updated to revision 6.
+Sending        F.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 7.
+admin@MacBook-Pro-RushB svn_u2 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u2"
+svn update
+echo "// r7 from user2" >> J.java
+svn commit -m "r7 user2"
+
+Updating '.':
+At revision 7.
+Sending        J.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 8.
+admin@MacBook-Pro-RushB svn_u2 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u3"
+svn update
+echo "// r8 from user3" >> H.java
+svn commit -m "r8 user3"
+
+Updating '.':
+U    F.java
+U    J.java
+Updated to revision 8.
+Sending        H.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 9.
+admin@MacBook-Pro-RushB svn_u3 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u2"
+svn update
+echo "// r9 from user2" >> B.java
+svn commit -m "r9 user2"
+
+Updating '.':
+U    H.java
+Updated to revision 9.
+Sending        B.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 10.
+admin@MacBook-Pro-RushB svn_u2 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u3"
+svn update
+echo "// r10 from user3" >> F.java
+svn commit -m "r10 user3"
+
+Updating '.':
+U    B.java
+Updated to revision 10.
+Sending        F.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 11.
+admin@MacBook-Pro-RushB svn_u3 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u1"
+svn update
+
+Updating '.':
+U    J.java
+U    B.java
+U    F.java
+U    H.java
+Updated to revision 11.
+admin@MacBook-Pro-RushB svn_u1 % echo "// r11 merge user1 + user3" >> merge11.txt
+svn commit -m "r11 merge user1 + user3"
+admin@MacBook-Pro-RushB svn_u1 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u2"
+svn update
+echo "// r12 from user2" >> J.java
+svn commit -m "r12 user2"
+
+Updating '.':
+U    F.java
+Updated to revision 11.
+Sending        J.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 12.
+admin@MacBook-Pro-RushB svn_u2 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u2"
+svn update
+echo "// r13 from user2" >> H.java
+svn commit -m "r13 user2"
+
+Updating '.':
+At revision 12.
+Sending        H.java
+Transmitting file data .done
+Committing transaction...
+Committed revision 13.
+admin@MacBook-Pro-RushB svn_u2 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/svn_u1"
+svn update
+Updating '.':
+U    H.java
+U    J.java
+Updated to revision 13.
+admin@MacBook-Pro-RushB svn_u1 % echo "// r14 final merge user1+user2" >> merge14.txt
+svn commit -m "r14 merge user1 + user2"
+admin@MacBook-Pro-RushB svn_u1 % cd "/Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git"
+git init --bare gitrepo
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo/
+admin@MacBook-Pro-RushB lab_git % git clone gitrepo git_u1
+git clone gitrepo git_u2
+git clone gitrepo git_u3
+
+Cloning into 'git_u1'...
+warning: You appear to have cloned an empty repository.
+done.
+Cloning into 'git_u2'...
+warning: You appear to have cloned an empty repository.
+done.
+Cloning into 'git_u3'...
+warning: You appear to have cloned an empty repository.
+done.
+admin@MacBook-Pro-RushB lab_git % cd git_u1
+cp ~/Downloads/commit9/* .
+git add .
+git commit -m "r0 initial"
+git push
+
+[master (root-commit) 4b18ad5] r0 initial
+ 5 files changed, 61 insertions(+)
+ create mode 100755 *
+ create mode 100755 B.java
+ create mode 100755 F.java
+ create mode 100755 H.java
+ create mode 100755 J.java
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (7/7), 874 bytes | 291.00 KiB/s, done.
+Total 7 (delta 0), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+ * [new branch]      master -> master
+admin@MacBook-Pro-RushB git_u1 % git branch user1
+git branch user2
+git branch user3
+
+admin@MacBook-Pro-RushB git_u1 % cd ../            
+admin@MacBook-Pro-RushB .Trash % cd ../
+admin@MacBook-Pro-RushB ~ % cd '/Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git'
+admin@MacBook-Pro-RushB lab_git % git init
+
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/.git/
+admin@MacBook-Pro-RushB lab_git % git add .
+git commit -m "r0: initial version"
+
+[master (root-commit) c81acbf] r0: initial version
+ 5 files changed, 61 insertions(+)
+ create mode 100755 *
+ create mode 100755 B.java
+ create mode 100755 F.java
+ create mode 100755 H.java
+ create mode 100755 J.java
+admin@MacBook-Pro-RushB lab_git % git branch user1
+git branch user2
+git branch user3
+
+admin@MacBook-Pro-RushB lab_git % git checkout user1
+
+Switched to branch 'user1'
+admin@MacBook-Pro-RushB lab_git % git add B.java
+git commit -m "r2: changes by user1"
+On branch user1
+nothing to commit, working tree clean
+admin@MacBook-Pro-RushB lab_git % mkdir gitrepo
+cd gitrepo
+git init --bare
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo/
+admin@MacBook-Pro-RushB gitrepo % cd ..
+git clone gitrepo git_u1
+git clone gitrepo git_u2
+git clone gitrepo git_u3
+
+Cloning into 'git_u1'...
+warning: You appear to have cloned an empty repository.
+done.
+Cloning into 'git_u2'...
+warning: You appear to have cloned an empty repository.
+done.
+Cloning into 'git_u3'...
+warning: You appear to have cloned an empty repository.
+done.
+admin@MacBook-Pro-RushB lab_git % cd git_u1
+cp ~/Downloads/commit9/* .
+git add .
+git commit -m "r0: initial import"
+git push
+
+[master (root-commit) 2756d4b] r0: initial import
+ 5 files changed, 61 insertions(+)
+ create mode 100755 *
+ create mode 100755 B.java
+ create mode 100755 F.java
+ create mode 100755 H.java
+ create mode 100755 J.java
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (7/7), 880 bytes | 293.00 KiB/s, done.
+Total 7 (delta 0), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+ * [new branch]      master -> master
+admin@MacBook-Pro-RushB git_u1 % cd ../git_u3
+git pull
+echo "// r1 from user3" >> B.java
+git add B.java
+git commit -m "r1 user3"
+git push
+
+remote: Enumerating objects: 7, done.
+remote: Counting objects: 100% (7/7), done.
+remote: Compressing objects: 100% (7/7), done.
+remote: Total 7 (delta 0), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (7/7), 860 bytes | 66.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+ * [new branch]      master     -> origin/master
+[master 204d096] r1 user3
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 301 bytes | 100.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   2756d4b..204d096  master -> master
+admin@MacBook-Pro-RushB git_u3 % cd ../git_u1
+git pull
+echo "// r2 from user1" >> F.java
+git add F.java
+git commit -m "r2 user1"
+git push
+
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 281 bytes | 28.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   2756d4b..204d096  master     -> origin/master
+Updating 2756d4b..204d096
+Fast-forward
+ B.java | 1 +
+ 1 file changed, 1 insertion(+)
+[master 7f46fe8] r2 user1
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 315 bytes | 105.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   204d096..7f46fe8  master -> master
+admin@MacBook-Pro-RushB git_u1 % cd ../git_u2
+git pull
+echo "// r3 from user2" >> H.java
+git add H.java
+git commit -m "r3 user2"
+git push
+
+remote: Enumerating objects: 13, done.
+remote: Counting objects: 100% (13/13), done.
+remote: Compressing objects: 100% (13/13), done.
+remote: Total 13 (delta 4), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (13/13), 1.28 KiB | 62.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+ * [new branch]      master     -> origin/master
+[master 42c5cfd] r3 user2
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 324 bytes | 108.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   7f46fe8..42c5cfd  master -> master
+admin@MacBook-Pro-RushB git_u2 % cd ../git_u1
+git pull
+echo "// r4 from user1" >> J.java
+git add J.java
+git commit -m "r4 user1"
+git push
+
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 304 bytes | 11.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   7f46fe8..42c5cfd  master     -> origin/master
+Updating 7f46fe8..42c5cfd
+Fast-forward
+ H.java | 1 +
+ 1 file changed, 1 insertion(+)
+[master 84ecc5e] r4 user1
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 316 bytes | 105.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   42c5cfd..84ecc5e  master -> master
+admin@MacBook-Pro-RushB git_u1 % cd ../git_u3
+git pull
+echo "// r5 from user3" >> B.java
+git add B.java
+git commit -m "r5 user3"
+git push
+
+remote: Enumerating objects: 13, done.
+remote: Counting objects: 100% (13/13), done.
+remote: Compressing objects: 100% (9/9), done.
+remote: Total 9 (delta 2), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (9/9), 919 bytes | 65.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   204d096..84ecc5e  master     -> origin/master
+Updating 204d096..84ecc5e
+Fast-forward
+ F.java | 1 +
+ H.java | 1 +
+ J.java | 1 +
+ 3 files changed, 3 insertions(+)
+[master c402607] r5 user3
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 301 bytes | 100.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   84ecc5e..c402607  master -> master
+admin@MacBook-Pro-RushB git_u3 % cd ../git_u2
+git pull
+echo "// r6 from user2" >> F.java
+git add F.java
+git commit -m "r6 user2"
+git push
+
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (9/9), done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 6 (delta 3), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (6/6), 588 bytes | 49.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   42c5cfd..c402607  master     -> origin/master
+Updating 42c5cfd..c402607
+Fast-forward
+ B.java | 1 +
+ J.java | 1 +
+ 2 files changed, 2 insertions(+)
+[master 22e33c6] r6 user2
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 300 bytes | 100.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   c402607..22e33c6  master -> master
+admin@MacBook-Pro-RushB git_u2 % cd ../git_u2
+git pull
+echo "// r7 from user2" >> J.java
+git add J.java
+git commit -m "r7 user2"
+git push
+
+Already up to date.
+[master 6b16ab4] r7 user2
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 295 bytes | 98.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   22e33c6..6b16ab4  master -> master
+admin@MacBook-Pro-RushB git_u2 % cd ../git_u3
+git pull
+echo "// r8 from user3" >> H.java
+git add H.java
+git commit -m "r8 user3"
+git push
+
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (9/9), done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 6 (delta 4), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (6/6), 548 bytes | 42.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   c402607..6b16ab4  master     -> origin/master
+Updating c402607..6b16ab4
+Fast-forward
+ F.java | 1 +
+ J.java | 1 +
+ 2 files changed, 2 insertions(+)
+[master 6ddfb26] r8 user3
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 300 bytes | 100.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   6b16ab4..6ddfb26  master -> master
+admin@MacBook-Pro-RushB git_u3 % cd ../git_u2
+git pull
+echo "// r9 from user2" >> B.java
+git add B.java
+git commit -m "r9 user2"
+git push
+
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 280 bytes | 25.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   6b16ab4..6ddfb26  master     -> origin/master
+Updating 6b16ab4..6ddfb26
+Fast-forward
+ H.java | 1 +
+ 1 file changed, 1 insertion(+)
+[master 23c5218] r9 user2
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 301 bytes | 100.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   6ddfb26..23c5218  master -> master
+admin@MacBook-Pro-RushB git_u2 % cd ../git_u3
+git pull
+echo "// r10 from user3" >> F.java
+git add F.java
+git commit -m "r10 user3"
+git push
+
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 281 bytes | 25.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   6ddfb26..23c5218  master     -> origin/master
+Updating 6ddfb26..23c5218
+Fast-forward
+ B.java | 1 +
+ 1 file changed, 1 insertion(+)
+[master 0261a21] r10 user3
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 299 bytes | 99.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   23c5218..0261a21  master -> master
+admin@MacBook-Pro-RushB git_u3 % cd ../git_u1
+git pull
+echo "// r11 merge user1 + user3" >> merge11.txt
+git add merge11.txt
+git commit -m "r11 merge user1 + user3"
+git push
+
+remote: Enumerating objects: 23, done.
+remote: Counting objects: 100% (23/23), done.
+remote: Compressing objects: 100% (18/18), done.
+remote: Total 18 (delta 10), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (18/18), 1.53 KiB | 74.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   84ecc5e..0261a21  master     -> origin/master
+Updating 84ecc5e..0261a21
+Fast-forward
+ B.java | 2 ++
+ F.java | 2 ++
+ H.java | 1 +
+ J.java | 1 +
+ 4 files changed, 6 insertions(+)
+[master fa1af84] r11 merge user1 + user3
+ 1 file changed, 1 insertion(+)
+ create mode 100644 merge11.txt
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 305 bytes | 101.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   0261a21..fa1af84  master -> master
+admin@MacBook-Pro-RushB git_u1 % cd ../git_u2
+git pull
+echo "// r12 from user2" >> J.java
+git add J.java
+git commit -m "r12 user2"
+git push
+
+remote: Enumerating objects: 8, done.
+remote: Counting objects: 100% (8/8), done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 6 (delta 3), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (6/6), 534 bytes | 41.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   23c5218..fa1af84  master     -> origin/master
+Updating 23c5218..fa1af84
+Fast-forward
+ F.java      | 1 +
+ merge11.txt | 1 +
+ 2 files changed, 2 insertions(+)
+ create mode 100644 merge11.txt
+[master 1f11cf0] r12 user2
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 301 bytes | 100.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   fa1af84..1f11cf0  master -> master
+admin@MacBook-Pro-RushB git_u2 % cd ../git_u2
+git pull
+echo "// r13 from user2" >> H.java
+git add H.java
+git commit -m "r13 user2"
+git push
+
+Already up to date.
+[master 917912a] r13 user2
+ 1 file changed, 1 insertion(+)
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 299 bytes | 99.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   1f11cf0..917912a  master -> master
+admin@MacBook-Pro-RushB git_u2 % cd ../git_u1
+git pull
+echo "// r14 final merge user1 + user2" >> merge14.txt
+git add merge14.txt
+git commit -m "r14 merge user1 + user2"
+git push
+
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (9/9), done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 6 (delta 3), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (6/6), 657 bytes | 50.00 KiB/s, done.
+From /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   fa1af84..917912a  master     -> origin/master
+Updating fa1af84..917912a
+Fast-forward
+ H.java | 1 +
+ J.java | 1 +
+ 2 files changed, 2 insertions(+)
+[master 71e9636] r14 merge user1 + user2
+ 1 file changed, 1 insertion(+)
+ create mode 100644 merge14.txt
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 313 bytes | 104.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+To /Users/admin/ITMO/3 Курс/ОПИ/2lab/lab_git/gitrepo
+   917912a..71e9636  master -> master
+admin@MacBook-Pro-RushB git_u1 % git log --graph --oneline --decorate --all --date-
+order
+fatal: unrecognized argument: --date-
+zsh: command not found: order
+admin@MacBook-Pro-RushB git_u1 % git log --graph --oneline --decorate --all --date-order
+* 71e9636 (HEAD -> master, origin/master) r14 merge user1 + user2
+* 917912a r13 user2
+* 1f11cf0 r12 user2
+* fa1af84 r11 merge user1 + user3
+* 0261a21 r10 user3
+* 23c5218 r9 user2
+* 6ddfb26 r8 user3
+* 6b16ab4 r7 user2
+* 22e33c6 r6 user2
+* c402607 r5 user3
+* 84ecc5e r4 user1
+* 42c5cfd r3 user2
+* 7f46fe8 r2 user1
+* 204d096 r1 user3
+* 2756d4b r0: initial import
+admin@MacBook-Pro-RushB git_u1 % 

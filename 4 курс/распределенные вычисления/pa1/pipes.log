@@ -1,0 +1,6 @@
+Pipe 0->1: r=5 w=6
+Pipe 0->2: r=7 w=8
+Pipe 1->0: r=9 w=10
+Pipe 1->2: r=11 w=12
+Pipe 2->0: r=13 w=14
+Pipe 2->1: r=15 w=16
